@@ -1,0 +1,11 @@
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
+trabalho/
+bruto/
+prontos/
+*.mp4
+*.mov
+.DS_Store

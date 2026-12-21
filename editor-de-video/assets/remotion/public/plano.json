@@ -1,0 +1,53 @@
+{
+ "fps": 30,
+ "duracao": 16,
+ "video": "base_video.mp4",
+ "tema": {
+  "fundo": "#0d0d10",
+  "card": "#18181d",
+  "borda": "#2c2c34",
+  "texto": "#f4f1ea",
+  "apagado": "#9b978e",
+  "destaque": "#FFD966"
+ },
+ "divisao": 1100,
+ "deslocamentoRosto": -50,
+ "cenas": [
+  {
+   "de": 1.0,
+   "ate": 4.0,
+   "tipo": "titulo",
+   "selo": "Passo 1",
+   "titulo": "Monta o *ambiente*",
+   "sub": "uma pasta, três subpastas"
+  },
+  {
+   "de": 4.0,
+   "ate": 8.0,
+   "tipo": "digitando",
+   "selo": "Prompt",
+   "texto": "Edita o vídeo da pasta bruto no meu estilo: corta pausas, coloca legenda e efeitos."
+  },
+  {
+   "de": 8.0,
+   "ate": 12.0,
+   "tipo": "lista",
+   "titulo": "O que ele *faz*",
+   "itens": [
+    "Corta pausas e repetições",
+    "Legenda palavra por palavra",
+    "Efeitos sonoros suaves"
+   ]
+  },
+  {
+   "de": 12.0,
+   "ate": 15.0,
+   "tipo": "numero",
+   "valor": 50,
+   "prefixo": "≈ ",
+   "sufixo": "%",
+   "rotulo": "do limite por vídeo"
+  }
+ ],
+ "cronometro": null
+}
